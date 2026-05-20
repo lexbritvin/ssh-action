@@ -522,7 +522,7 @@ runs:
     # STEP 7: Cleanup Handler (Post-Run)
     # ==========================================
     - name: 🧹 Setup Cleanup Handler
-      uses: srz-zumix/post-run-action@v2
+      uses: srz-zumix/post-run-action@v3
       if: ${{ inputs.dry-run != 'true' }}
       env:
         SSH_CMD: ${{ steps.cmd.outputs.base }}
